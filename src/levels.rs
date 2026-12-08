@@ -1,0 +1,152 @@
+//! Level data. To add a level, add one entry here. Nothing else changes.
+//!
+//! `par_moves` must be the fewest moves possible. `cargo test` solves every
+//! level and prints the true number if yours is off.
+
+use crate::engine::LevelDef;
+
+pub const LEVELS: &[LevelDef] = &[
+    LevelDef {
+        name: "First Push",
+        par_secs: 25.0,
+        par_moves: 11,
+        hint: "Push the stone onto the plate. The door stays open while a stone sits on it.",
+        map: &[
+            "###########",
+            "#@..R...B.#",
+            "#.........#",
+            "#####D#####",
+            "#####E#####",
+            "###########",
+        ],
+    },
+    LevelDef {
+        name: "Across the Wall",
+        par_secs: 40.0,
+        par_moves: 14,
+        hint: "Matching portals link the two rooms. Walk into the lever on the wall to raise the gate.",
+        map: &[
+            "#########L###",
+            "#@....#.....#",
+            "#.....#.....#",
+            "#..1..#..1..#",
+            "#.....#.....#",
+            "#######G#####",
+            "#######E#####",
+            "#############",
+        ],
+    },
+    LevelDef {
+        name: "Two Plates",
+        par_secs: 90.0,
+        par_moves: 25,
+        hint: "Both plates need a stone before the door opens. A stone in a corner is stuck, so undo with Z.",
+        map: &[
+            "#############",
+            "#@....#.....#",
+            "#.R...#..R..#",
+            "#.....#.....#",
+            "#1..B.#1...B#",
+            "#########D###",
+            "#########E###",
+            "#############",
+        ],
+    },
+    LevelDef {
+        name: "Thin Ice",
+        par_secs: 40.0,
+        par_moves: 11,
+        hint: "Ice keeps things sliding until they hit something. Stones slide too.",
+        map: &[
+            "#############",
+            "#@....#.....#",
+            "#.R...~~~~B.#",
+            "#.....#.....#",
+            "#######D#####",
+            "#######E#####",
+            "#############",
+        ],
+    },
+    LevelDef {
+        name: "Bridge Work",
+        par_secs: 80.0,
+        par_moves: 20,
+        hint: "A stone pushed into a pit fills it for good. The player cannot cross an open pit.",
+        map: &[
+            "###############",
+            "#@..R.O...O..E#",
+            "#...R.#########",
+            "#.....#########",
+            "###############",
+        ],
+    },
+    LevelDef {
+        name: "Treadmill",
+        par_secs: 60.0,
+        par_moves: 13,
+        hint: "Belts carry one tile at the end of every move, stones and you alike.",
+        map: &[
+            "###############",
+            "#......#......#",
+            "#.R....>>>>B..#",
+            "#@.....#......#",
+            "############D##",
+            "############E##",
+            "###############",
+        ],
+    },
+    LevelDef {
+        name: "Keymaster",
+        par_secs: 150.0,
+        par_moves: 37,
+        hint: "Each key opens one lock. Spend the first one where it gets you more keys.",
+        map: &[
+            "###############",
+            "#K..#....K#.#.#",
+            "#..OX.R@..X.XE#",
+            "#K..#.....#.#.#",
+            "###############",
+        ],
+    },
+    LevelDef {
+        name: "Peril and Danger",
+        par_secs: 180.0,
+        par_moves: 43,
+        hint: "Cracked floor falls away once you step off it. Getting back takes stones.",
+        map: &[
+            "##############",
+            "#...####....K#",
+            "#@..cc.......#",
+            "#...####.R.R.#",
+            "##X#####.....#",
+            "##E#####.....#",
+            "##############",
+        ],
+    },
+    LevelDef {
+        name: "Back and Forth",
+        par_secs: 60.0,
+        par_moves: 15,
+        hint: "Spikes flip after every move. Pulling a lever or sliding on ice changes your step.",
+        map: &[
+            "##L##########",
+            "#@..#########",
+            "#...GsSsSsSE#",
+            "#.~.#########",
+            "#############",
+        ],
+    },
+    LevelDef {
+        name: "Grand Tour",
+        par_secs: 150.0,
+        par_moves: 24,
+        hint: "Bridge the pit, slide a stone onto the plate, pull the lever, get the key, time the spikes.",
+        map: &[
+            "###########L#######",
+            "#@..#.R~~B#.#######",
+            "#.R.O.....D.GsSsXE#",
+            "#...#.....#K#######",
+            "###################",
+        ],
+    },
+];
